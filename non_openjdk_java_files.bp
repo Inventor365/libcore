@@ -86,6 +86,7 @@ filegroup {
     name: "non_openjdk_javadoc_libart_files",
     srcs: [
         "libart/src/main/java/dalvik/system/AnnotatedStackTraceElement.java",
+        "libart/src/main/java/dalvik/system/ArtHookBridge.java",
         "libart/src/main/java/dalvik/system/ClassExt.java",
         "libart/src/main/java/dalvik/system/TransactionAbortError.java",
         "libart/src/main/java/dalvik/system/VirtualThreadContext.java",
